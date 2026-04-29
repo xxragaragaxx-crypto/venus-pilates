@@ -1,0 +1,1333 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>美姿勢ピラティスサロン Venus | 理学療法士のパーソナルピラティス（福岡県福津市）</title>
+<meta name="description" content="美姿勢ピラティスサロン Venus｜理学療法士16年の経験をもつ指導者による、完全マンツーマンのパーソナルピラティス。見立てから始める、あなただけのレッスン。福岡県福津市 宮司浜・女性専用・自宅サロン。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Cormorant:ital,wght@0,300;0,400;1,300;1,400&family=Italiana&family=Marcellus&family=Shippori+Mincho+B1:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #FEFCFA;
+    --bg-alt: #F8F1ED;
+    --bg-card: #FFFFFF;
+    --pink-50: #FBEFED;
+    --pink-100: #F6E5E4;
+    --pink-200: #ECCCC9;
+    --pink-300: #D8A7A3;
+    --gold: #B8915E;
+    --gold-dark: #8F6E3F;
+    --gold-light: #DBC4A0;
+    --text: #2A2724;
+    --text-muted: #6B6561;
+    --text-faint: #A39A93;
+    --border: #EADFD7;
+    --border-soft: #F0E7DF;
+    --font-mincho: 'Shippori Mincho B1', serif;
+    --font-gothic: 'Zen Kaku Gothic New', sans-serif;
+    --font-en: 'Cormorant Garamond', serif;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--font-gothic);
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.9;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    font-feature-settings: "palt";
+  }
+  a { color: inherit; text-decoration: none; }
+  img { max-width: 100%; display: block; }
+  ::selection { background: var(--pink-200); color: var(--text); }
+
+  /* ===== NAV ===== */
+  .nav {
+    position: fixed; top: 0; left: 0; right: 0;
+    padding: 20px 48px;
+    display: flex; justify-content: space-between; align-items: center;
+    z-index: 100;
+    background: rgba(254, 252, 250, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.3s;
+  }
+  .nav.scrolled { border-bottom-color: var(--border-soft); }
+  .nav-logo {
+    font-family: 'Italiana', serif;
+    font-size: 32px;
+    font-weight: 400;
+    letter-spacing: 0.18em;
+    color: var(--text);
+    line-height: 1;
+    text-indent: 0.18em;
+  }
+  .nav-logo-sub {
+    display: block;
+    font-family: var(--font-mincho);
+    font-size: 10px;
+    letter-spacing: 0.32em;
+    color: var(--gold);
+    margin-top: 6px;
+    font-weight: 400;
+    text-indent: 0.32em;
+  }
+  .nav-menu {
+    display: flex; gap: 36px; align-items: center;
+    list-style: none;
+  }
+  .nav-menu a {
+    font-size: 13px;
+    color: var(--text-muted);
+    letter-spacing: 0.08em;
+    transition: color 0.2s;
+  }
+  .nav-menu a:hover { color: var(--gold); }
+  .nav-cta {
+    padding: 10px 22px;
+    background: var(--text);
+    color: var(--bg) !important;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    border-radius: 0;
+    border: 1px solid var(--text);
+    transition: all 0.3s;
+  }
+  .nav-cta:hover {
+    background: var(--gold) !important;
+    border-color: var(--gold);
+    color: var(--bg) !important;
+  }
+  .nav-toggle { display: none; background: none; border: none; cursor: pointer; padding: 4px; }
+  .nav-toggle span {
+    display: block; width: 24px; height: 1px;
+    background: var(--text); margin: 6px 0;
+    transition: transform 0.3s;
+  }
+
+  /* ===== HERO ===== */
+  .hero {
+    min-height: 100vh;
+    display: flex; align-items: center;
+    position: relative;
+    padding: 140px 48px 80px;
+    background: linear-gradient(180deg, var(--bg) 0%, var(--pink-50) 100%);
+    overflow: hidden;
+  }
+  .hero-decor {
+    position: absolute; top: 0; right: 0;
+    width: 55%; height: 100%;
+    background:
+      radial-gradient(ellipse at 70% 50%, var(--pink-100) 0%, transparent 60%),
+      radial-gradient(ellipse at 80% 20%, var(--gold-light) 0%, transparent 40%);
+    opacity: 0.5;
+    pointer-events: none;
+  }
+  .hero-waves {
+    position: absolute; bottom: 0; left: 0; right: 0;
+    height: 180px; opacity: 0.18;
+    pointer-events: none;
+  }
+  .hero-content {
+    position: relative; z-index: 2;
+    max-width: 1200px; margin: 0 auto;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 80px; align-items: center;
+  }
+  .hero-eyebrow {
+    font-family: var(--font-en);
+    font-size: 13px;
+    letter-spacing: 0.4em;
+    color: var(--gold);
+    margin-bottom: 28px;
+    text-transform: uppercase;
+    font-weight: 400;
+  }
+  .hero-eyebrow::before {
+    content: ""; display: inline-block;
+    width: 28px; height: 1px;
+    background: var(--gold);
+    vertical-align: middle;
+    margin-right: 14px;
+  }
+  .hero h1 {
+    font-family: var(--font-mincho);
+    font-size: clamp(32px, 4.2vw, 54px);
+    font-weight: 500;
+    line-height: 1.45;
+    letter-spacing: 0.04em;
+    margin-bottom: 32px;
+    color: var(--text);
+  }
+  .hero h1 .comma {
+    color: var(--gold);
+  }
+  .hero-sub {
+    font-size: 16px;
+    color: var(--text-muted);
+    line-height: 1.9;
+    margin-bottom: 48px;
+    letter-spacing: 0.03em;
+  }
+  .hero-badges {
+    display: flex; flex-wrap: wrap; gap: 12px;
+    margin-bottom: 48px;
+  }
+  .badge {
+    padding: 8px 18px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    border-radius: 999px;
+  }
+  .hero-cta-group { display: flex; gap: 16px; flex-wrap: wrap; }
+  .btn-primary {
+    display: inline-flex; align-items: center; gap: 12px;
+    padding: 18px 36px;
+    background: var(--text);
+    color: var(--bg);
+    font-size: 14px;
+    letter-spacing: 0.12em;
+    border: 1px solid var(--text);
+    transition: all 0.3s;
+    cursor: pointer;
+  }
+  .btn-primary:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+  }
+  .btn-primary .arrow { transition: transform 0.3s; }
+  .btn-primary:hover .arrow { transform: translateX(4px); }
+  .btn-secondary {
+    display: inline-flex; align-items: center; gap: 12px;
+    padding: 18px 36px;
+    background: transparent;
+    color: var(--text);
+    font-size: 14px;
+    letter-spacing: 0.12em;
+    border: 1px solid var(--text);
+    transition: all 0.3s;
+  }
+  .btn-secondary:hover { background: var(--text); color: var(--bg); }
+  .hero-visual {
+    position: relative;
+    aspect-ratio: 4/5;
+    background: linear-gradient(135deg, var(--pink-100) 0%, var(--gold-light) 100%);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+  .hero-visual::before {
+    content: "HERO IMAGE / 海・スタジオ";
+    position: absolute; top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: var(--font-en);
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    color: var(--gold-dark);
+    opacity: 0.6;
+  }
+  .hero-visual-accent {
+    position: absolute; top: -20px; right: -20px;
+    width: 140px; height: 140px;
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    opacity: 0.5;
+  }
+
+  /* ===== SECTION BASICS ===== */
+  section {
+    padding: 140px 48px;
+    position: relative;
+  }
+  .section-inner { max-width: 1200px; margin: 0 auto; }
+  .section-header {
+    text-align: center;
+    margin-bottom: 80px;
+  }
+  .eyebrow {
+    font-family: var(--font-en);
+    font-size: 12px;
+    letter-spacing: 0.4em;
+    color: var(--gold);
+    text-transform: uppercase;
+    display: inline-block;
+    margin-bottom: 20px;
+  }
+  .eyebrow::before, .eyebrow::after {
+    content: ""; display: inline-block;
+    width: 24px; height: 1px;
+    background: var(--gold);
+    vertical-align: middle;
+  }
+  .eyebrow::before { margin-right: 14px; }
+  .eyebrow::after { margin-left: 14px; }
+  .section-title {
+    font-family: var(--font-mincho);
+    font-size: clamp(26px, 3vw, 36px);
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    line-height: 1.5;
+    color: var(--text);
+  }
+  .section-subtitle {
+    font-size: 15px;
+    color: var(--text-muted);
+    margin-top: 20px;
+    line-height: 2;
+  }
+
+  /* ===== WHO ===== */
+  .who { background: var(--bg-alt); }
+  .who-list {
+    max-width: 720px; margin: 0 auto;
+    list-style: none;
+  }
+  .who-list li {
+    display: flex; align-items: flex-start; gap: 20px;
+    padding: 22px 0;
+    border-bottom: 1px solid var(--border-soft);
+    font-size: 16px;
+    color: var(--text);
+    letter-spacing: 0.03em;
+  }
+  .who-list li:last-child { border-bottom: none; }
+  .who-list li::before {
+    content: "";
+    flex-shrink: 0;
+    width: 8px; height: 8px;
+    margin-top: 12px;
+    background: var(--gold);
+    border-radius: 50%;
+  }
+
+  /* ===== FEATURES ===== */
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-top: 60px;
+  }
+  .feature-card {
+    background: var(--bg-card);
+    padding: 48px 36px;
+    border: 1px solid var(--border-soft);
+    position: relative;
+    transition: all 0.4s;
+  }
+  .feature-card:hover {
+    border-color: var(--gold-light);
+    transform: translateY(-4px);
+  }
+  .feature-num {
+    font-family: var(--font-en);
+    font-size: 48px;
+    font-weight: 300;
+    color: var(--gold);
+    line-height: 1;
+    margin-bottom: 24px;
+    letter-spacing: 0.05em;
+  }
+  .feature-title {
+    font-family: var(--font-mincho);
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: var(--text);
+    letter-spacing: 0.04em;
+  }
+  .feature-desc {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 2;
+    letter-spacing: 0.02em;
+  }
+
+  /* ===== ABOUT ===== */
+  .about {
+    background: linear-gradient(180deg, var(--bg) 0%, var(--bg-alt) 100%);
+  }
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 80px;
+    align-items: start;
+    margin-top: 40px;
+  }
+  .about-photo {
+    aspect-ratio: 3/4;
+    background: linear-gradient(135deg, var(--pink-100) 0%, var(--gold-light) 100%);
+    position: relative;
+    overflow: hidden;
+  }
+  .about-photo::before {
+    content: "PORTRAIT / 観葉植物";
+    position: absolute; top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: var(--font-en);
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    color: var(--gold-dark);
+    opacity: 0.6;
+  }
+  .about-photo-frame {
+    position: absolute; inset: -12px;
+    border: 1px solid var(--gold);
+    opacity: 0.3;
+    pointer-events: none;
+    transform: translate(12px, 12px);
+  }
+  .about-content {
+    padding-top: 10px;
+  }
+  .about-name {
+    font-family: var(--font-en);
+    font-size: 44px;
+    font-weight: 300;
+    letter-spacing: 0.05em;
+    margin-bottom: 6px;
+    color: var(--text);
+  }
+  .about-role {
+    font-size: 13px;
+    color: var(--gold);
+    letter-spacing: 0.2em;
+    margin-bottom: 40px;
+  }
+  .about-h3 {
+    font-family: var(--font-mincho);
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.6;
+    margin: 40px 0 20px;
+    padding-left: 16px;
+    border-left: 2px solid var(--gold);
+    letter-spacing: 0.04em;
+  }
+  .about-h3:first-of-type { margin-top: 0; }
+  .about p {
+    font-size: 15px;
+    color: var(--text);
+    line-height: 2.1;
+    margin-bottom: 20px;
+    letter-spacing: 0.03em;
+  }
+  .about-quote {
+    font-family: var(--font-mincho);
+    font-size: 18px;
+    line-height: 1.9;
+    font-style: normal;
+    color: var(--text);
+    padding: 24px 0 24px 28px;
+    margin: 20px 0;
+    border-left: 2px solid var(--gold);
+    background: var(--pink-50);
+    padding-right: 24px;
+    padding-top: 24px;
+    padding-bottom: 24px;
+    letter-spacing: 0.06em;
+  }
+  .about-credentials {
+    list-style: none;
+    margin: 16px 0 0;
+  }
+  .about-credentials li {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border-soft);
+    display: flex; justify-content: space-between;
+    font-size: 14px;
+    color: var(--text);
+  }
+  .about-credentials li:last-child { border-bottom: none; }
+  .about-credentials .cred-label {
+    font-weight: 500;
+    letter-spacing: 0.04em;
+  }
+  .about-credentials .cred-note {
+    color: var(--text-muted);
+    font-size: 13px;
+    letter-spacing: 0.02em;
+  }
+
+  /* ===== MENU / PRICE ===== */
+  .menu-intro {
+    text-align: center;
+    max-width: 620px; margin: 0 auto 60px;
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 2;
+  }
+  .plans {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+  .plan {
+    background: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    padding: 36px 24px;
+    text-align: center;
+    position: relative;
+    transition: all 0.3s;
+  }
+  .plan:hover { border-color: var(--gold-light); }
+  .plan-featured {
+    border-color: var(--gold);
+    border-width: 2px;
+    background: var(--pink-50);
+    position: relative;
+  }
+  .plan-featured::before {
+    content: "おすすめ";
+    position: absolute;
+    top: -14px; left: 50%;
+    transform: translateX(-50%);
+    background: var(--gold);
+    color: var(--bg);
+    padding: 4px 16px;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    font-family: var(--font-mincho);
+  }
+  .plan-label {
+    font-family: var(--font-mincho);
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--text);
+    min-height: 50px;
+    margin-bottom: 20px;
+    letter-spacing: 0.04em;
+  }
+  .plan-price {
+    font-family: var(--font-en);
+    font-size: 32px;
+    font-weight: 400;
+    color: var(--text);
+    line-height: 1;
+    letter-spacing: 0.02em;
+  }
+  .plan-price .yen {
+    font-size: 14px;
+    margin-left: 4px;
+    color: var(--text-muted);
+  }
+  .plan-unit {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 8px;
+    letter-spacing: 0.08em;
+  }
+  .plan-desc {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 16px;
+    line-height: 1.7;
+    letter-spacing: 0.02em;
+  }
+  .plan-note {
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-top: 40px;
+    line-height: 2;
+  }
+  .plan-note strong { color: var(--text); font-weight: 500; }
+
+  /* ===== FLOW ===== */
+  .flow { background: var(--bg-alt); }
+  .flow-intro {
+    text-align: center;
+    margin-bottom: 60px;
+    font-size: 15px;
+    color: var(--text-muted);
+  }
+  .flow-intro strong {
+    font-family: var(--font-mincho);
+    font-size: 22px;
+    color: var(--text);
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+  }
+  .flow-steps {
+    max-width: 760px; margin: 0 auto;
+  }
+  .flow-step {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 40px;
+    padding: 32px 0;
+    border-bottom: 1px solid var(--border-soft);
+    align-items: start;
+  }
+  .flow-step:last-child { border-bottom: none; }
+  .flow-num {
+    font-family: var(--font-en);
+    font-size: 40px;
+    font-weight: 300;
+    color: var(--gold);
+    line-height: 1;
+    letter-spacing: 0.05em;
+  }
+  .flow-num-sub {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 0.3em;
+    color: var(--text-faint);
+    margin-top: 6px;
+  }
+  .flow-step-title {
+    font-family: var(--font-mincho);
+    font-size: 19px;
+    font-weight: 500;
+    margin-bottom: 12px;
+    letter-spacing: 0.05em;
+  }
+  .flow-step-title .duration {
+    font-family: var(--font-en);
+    font-size: 14px;
+    color: var(--gold);
+    font-weight: 400;
+    margin-left: 8px;
+    letter-spacing: 0.1em;
+  }
+  .flow-step-desc {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 2;
+    letter-spacing: 0.02em;
+  }
+
+  /* ===== FAQ ===== */
+  .faq-list { max-width: 800px; margin: 0 auto; }
+  .faq-item {
+    border-bottom: 1px solid var(--border-soft);
+  }
+  .faq-question {
+    width: 100%;
+    padding: 24px 48px 24px 0;
+    background: none;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+    font-family: var(--font-gothic);
+    font-size: 15px;
+    color: var(--text);
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    line-height: 1.7;
+    position: relative;
+    transition: color 0.2s;
+  }
+  .faq-question:hover { color: var(--gold); }
+  .faq-question::before {
+    content: "Q";
+    font-family: var(--font-en);
+    color: var(--gold);
+    margin-right: 16px;
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+  }
+  .faq-question::after {
+    content: "";
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    width: 12px; height: 1px;
+    background: var(--text-muted);
+    transition: transform 0.3s;
+  }
+  .faq-question.open::after { transform: rotate(90deg); }
+  .faq-question span.plus-v {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    width: 1px; height: 12px;
+    background: var(--text-muted);
+    transform: translateY(-50%);
+    transition: opacity 0.3s;
+  }
+  .faq-question.open span.plus-v { opacity: 0; }
+  .faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.4s ease;
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 2;
+    letter-spacing: 0.03em;
+  }
+  .faq-answer.open {
+    max-height: 500px;
+    padding: 0 0 28px 32px;
+  }
+  .faq-answer p + p { margin-top: 12px; }
+  .faq-answer em {
+    display: block;
+    margin-top: 12px;
+    font-size: 12px;
+    color: var(--text-faint);
+    font-style: normal;
+  }
+
+  /* ===== ACCESS ===== */
+  .access { background: var(--bg-alt); }
+  .access-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+  }
+  .access-visual {
+    aspect-ratio: 4/5;
+    background: linear-gradient(180deg, var(--pink-100) 0%, var(--gold-light) 100%);
+    position: relative;
+    overflow: hidden;
+  }
+  .access-visual::before {
+    content: "IMAGE / 海・サロン外観";
+    position: absolute; top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: var(--font-en);
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    color: var(--gold-dark);
+    opacity: 0.6;
+  }
+  .access-info h3 {
+    font-family: var(--font-mincho);
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    letter-spacing: 0.05em;
+    line-height: 1.6;
+  }
+  .access-location {
+    font-size: 18px;
+    color: var(--text);
+    margin-bottom: 12px;
+    letter-spacing: 0.06em;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+  }
+  .access-note {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 32px;
+    line-height: 1.9;
+  }
+  .access-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 32px;
+  }
+  .access-table th,
+  .access-table td {
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border-soft);
+    font-size: 14px;
+    text-align: left;
+    vertical-align: top;
+    letter-spacing: 0.04em;
+  }
+  .access-table th {
+    width: 110px;
+    font-weight: 500;
+    color: var(--text);
+  }
+  .access-table td {
+    color: var(--text-muted);
+    line-height: 1.9;
+  }
+  .access-atmosphere {
+    font-family: var(--font-mincho);
+    font-size: 15px;
+    color: var(--text);
+    line-height: 2;
+    padding: 24px;
+    background: var(--bg);
+    border-left: 2px solid var(--gold);
+    letter-spacing: 0.06em;
+  }
+
+  /* ===== CTA ===== */
+  .cta {
+    background: var(--text);
+    color: var(--bg);
+    text-align: center;
+    padding: 120px 48px;
+  }
+  .cta .eyebrow { color: var(--gold-light); }
+  .cta .eyebrow::before, .cta .eyebrow::after { background: var(--gold-light); }
+  .cta-title {
+    font-family: var(--font-mincho);
+    font-size: clamp(24px, 2.8vw, 32px);
+    font-weight: 500;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    color: var(--bg);
+    letter-spacing: 0.08em;
+  }
+  .cta-sub {
+    font-size: 15px;
+    opacity: 0.7;
+    margin-bottom: 40px;
+    letter-spacing: 0.04em;
+    line-height: 2;
+  }
+  .cta .btn-primary {
+    background: var(--bg);
+    color: var(--text);
+    border-color: var(--bg);
+  }
+  .cta .btn-primary:hover {
+    background: var(--gold);
+    color: var(--bg);
+    border-color: var(--gold);
+  }
+
+  /* ===== FOOTER ===== */
+  .footer {
+    padding: 60px 48px 32px;
+    background: var(--bg);
+    border-top: 1px solid var(--border-soft);
+  }
+  .footer-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 40px;
+    align-items: center;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--border-soft);
+  }
+  .footer-logo {
+    font-family: 'Italiana', serif;
+    font-size: 32px;
+    font-weight: 400;
+    letter-spacing: 0.18em;
+    color: var(--text);
+    line-height: 1;
+    text-indent: 0.18em;
+  }
+  .footer-logo-sub {
+    display: block;
+    font-family: var(--font-mincho);
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    color: var(--gold);
+    margin-top: 8px;
+    text-indent: 0.3em;
+  }
+  .footer-sns {
+    display: flex; gap: 20px;
+    list-style: none;
+  }
+  .footer-sns a {
+    font-family: var(--font-en);
+    font-size: 13px;
+    letter-spacing: 0.2em;
+    color: var(--text-muted);
+    transition: color 0.2s;
+  }
+  .footer-sns a:hover { color: var(--gold); }
+  .footer-bottom {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    color: var(--text-faint);
+    letter-spacing: 0.08em;
+  }
+  .footer-bottom a { color: var(--text-muted); margin-left: 20px; }
+  .footer-bottom a:hover { color: var(--gold); }
+
+  /* ===== FADE IN ===== */
+  .fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+  .fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 900px) {
+    .nav { padding: 16px 24px; }
+    .nav-menu { display: none; position: fixed; top: 60px; left: 0; right: 0; background: var(--bg); flex-direction: column; padding: 30px; gap: 24px; border-top: 1px solid var(--border-soft); }
+    .nav-menu.open { display: flex; }
+    .nav-toggle { display: block; }
+    .nav-cta { display: none; }
+    .hero { padding: 100px 24px 60px; }
+    .hero-content { grid-template-columns: 1fr; gap: 40px; }
+    .hero-visual { order: -1; aspect-ratio: 4/3; max-height: 320px; }
+    section { padding: 80px 24px; }
+    .section-header { margin-bottom: 50px; }
+    .features-grid { grid-template-columns: 1fr; gap: 20px; }
+    .about-grid { grid-template-columns: 1fr; gap: 40px; }
+    .plans { grid-template-columns: 1fr; }
+    .plan-label { min-height: auto; }
+    .flow-step { grid-template-columns: 70px 1fr; gap: 20px; padding: 24px 0; }
+    .flow-num { font-size: 32px; }
+    .access-grid { grid-template-columns: 1fr; gap: 40px; }
+    .footer-inner { grid-template-columns: 1fr; text-align: center; justify-items: center; gap: 24px; }
+    .footer-bottom { flex-direction: column; gap: 16px; }
+    .cta { padding: 80px 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="nav" id="nav">
+  <a href="#" class="nav-logo">
+    Venus
+    <span class="nav-logo-sub">美姿勢ピラティスサロン</span>
+  </a>
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="#who">こんな方へ</a></li>
+    <li><a href="#features">特長</a></li>
+    <li><a href="#about">プロフィール</a></li>
+    <li><a href="#menu">料金</a></li>
+    <li><a href="#flow">体験の流れ</a></li>
+    <li><a href="#faq">Q&amp;A</a></li>
+    <li><a href="#access">アクセス</a></li>
+    <li><a href="#cta" class="nav-cta">予約する</a></li>
+  </ul>
+  <button class="nav-toggle" id="navToggle" aria-label="menu">
+    <span></span>
+    <span></span>
+  </button>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-decor"></div>
+  <svg class="hero-waves" viewBox="0 0 1440 180" preserveAspectRatio="none">
+    <path d="M0,100 Q360,60 720,100 T1440,100 L1440,180 L0,180 Z" fill="#D8A7A3" opacity="0.3"/>
+    <path d="M0,130 Q360,100 720,130 T1440,130 L1440,180 L0,180 Z" fill="#B8915E" opacity="0.2"/>
+  </svg>
+  <div class="hero-content">
+    <div>
+      <div class="hero-eyebrow">Personal Pilates in Fukutsu</div>
+      <h1>身体を<span class="comma">、</span>根本から整える<span class="comma">。</span></h1>
+      <p class="hero-sub">理学療法士が指導する、完全マンツーマンのパーソナルピラティス。<br>見立てから始まる、あなただけのレッスンを。</p>
+      <div class="hero-badges">
+        <span class="badge">理学療法士による指導</span>
+        <span class="badge">完全マンツーマン</span>
+        <span class="badge">女性専用・自宅サロン</span>
+      </div>
+      <div class="hero-cta-group">
+        <a href="#cta" class="btn-primary">
+          体験レッスンを予約する
+          <span class="arrow">→</span>
+        </a>
+        <a href="#features" class="btn-secondary">
+          特長を見る
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-visual-accent"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHO ===== -->
+<section class="who" id="who">
+  <div class="section-inner">
+    <div class="section-header fade-in">
+      <span class="eyebrow">For You</span>
+      <h2 class="section-title">こんな方へ</h2>
+    </div>
+    <ul class="who-list fade-in">
+      <li>肩こり・腰痛を、その場しのぎで終わらせたくない</li>
+      <li>ピラティスや整体に通ったけれど、変化が長続きしなかった</li>
+      <li>体調や季節で変わる身体に、毎回合わせたレッスンを受けたい</li>
+      <li>不調の"理由"を知った上で、自分の身体と向き合っていきたい</li>
+      <li>結婚式のドレスをきれいに着こなしたい</li>
+      <li>いつまでも美しい姿勢を保ちたい</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== FEATURES ===== -->
+<section class="features" id="features">
+  <div class="section-inner">
+    <div class="section-header fade-in">
+      <span class="eyebrow">Features</span>
+      <h2 class="section-title">3つの特長</h2>
+      <p class="section-subtitle">一般的なピラティススタジオとは異なる、<br>このサロンならではの3つの軸。</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card fade-in">
+        <div class="feature-num">01</div>
+        <h3 class="feature-title">"なぜ不調なのか"<br>から整える</h3>
+        <p class="feature-desc">筋トレでも体操でもない。原因を見立ててから動かすのが、理学療法士の仕事です。</p>
+      </div>
+      <div class="feature-card fade-in">
+        <div class="feature-num">02</div>
+        <h3 class="feature-title">ピラティス ×<br>整体 × 東洋医学</h3>
+        <p class="feature-desc">運動指導に整体・アロマリンパ・東洋医学の視点を重ね、多角的に身体を整えます。</p>
+      </div>
+      <div class="feature-card fade-in">
+        <div class="feature-num">03</div>
+        <h3 class="feature-title">その日の身体に<br>その日の処方</h3>
+        <p class="feature-desc">同じ人でも、疲労・ホルモン・季節で身体は変わります。毎回見立て直してメニューを組みます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+  <div class="section-inner">
+    <div class="section-header fade-in">
+      <span class="eyebrow">Profile</span>
+      <h2 class="section-title">指導者について</h2>
+    </div>
+    <div class="about-grid">
+      <div class="fade-in">
+        <div class="about-photo" style="position: relative;">
+          <div class="about-photo-frame"></div>
+        </div>
+      </div>
+      <div class="about-content fade-in">
+        <div class="about-name">Maiko</div>
+        <div class="about-role">PHYSICAL THERAPIST / PILATES INSTRUCTOR</div>
+
+        <h3 class="about-h3">医療の現場から、<br>予防と美の領域へ</h3>
+        <p>理学療法士として16年。病院、クリニック、訪問リハビリの最前線で、延べ数千人の身体と向き合ってきました。機能回復や動作分析を専門として医療に携わる中で、だんだんと一つの問いが残るようになりました。</p>
+        <p><strong style="font-family: var(--font-mincho); font-weight: 500; font-size: 16px; letter-spacing: 0.05em;">「もっと手前の段階で、自分の身体を整える術を伝えられないだろうか」</strong>と。</p>
+        <p>その問いに導かれるようにピラティスと出会い、姿勢が変わることで呼吸やマインドまで変わっていく感覚を、自分の身体で実感しました。さらにミセスコンテストへの挑戦を通じて、"魅せる姿勢"や佇まいが人に与える印象の強さを痛感したことも、いまの指導観の根っこになっています。</p>
+        <p>医療の知識と、美容への感度。その両方を掛け合わせながら、誰もが自分史上最高の自分を引き出せる場所として、このサロンを立ち上げました。</p>
+
+        <h3 class="about-h3">資格・歩み</h3>
+        <p style="margin-bottom: 8px;">医療の枠組みから、予防・美容・心身の調和へとアプローチを広げてきました。</p>
+        <ul class="about-credentials">
+          <li><span class="cred-label">理学療法士（国家資格）</span><span class="cred-note">キャリアの原点</span></li>
+          <li><span class="cred-label">ピラティスインストラクター</span><span class="cred-note">3年・動きの質を解剖学から</span></li>
+          <li><span class="cred-label">パーソナルトレーナー</span><span class="cred-note">4年・筋力とボディメイク</span></li>
+          <li><span class="cred-label">整体 / アロマリンパ / 経絡</span><span class="cred-note">循環と東洋医学</span></li>
+        </ul>
+
+        <h3 class="about-h3">大切にしていること</h3>
+        <div class="about-quote">
+          目の前の人は、<br>
+          問題を抱えた人ではなく、<br>
+          本来の輝きを持っている人。
+        </div>
+        <p>どこかが悪いから"直す"のではなく、その人が本来持っている美しさを、姿勢と整え方から引き出していく。そんな伴走者でありたいと考えています。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MENU / PRICE ===== -->
+<section class="menu" id="menu">
+  <div class="section-inner">
+    <div class="section-header fade-in">
+      <span class="eyebrow">Menu &amp; Price</span>
+      <h2 class="section-title">料金・メニュー</h2>
+      <p class="section-subtitle">すべて税込表記です。</p>
+    </div>
+    <p class="menu-intro fade-in">はじめての方はまず、体験レッスン（60分）からお越しください。<br>当日のご入会で、入会金（11,000円）が無料になります。</p>
+    <div class="plans fade-in">
+      <div class="plan">
+        <div class="plan-label">体験レッスン<br>（60分）</div>
+        <div class="plan-price">5,500<span class="yen">円</span></div>
+        <div class="plan-unit">ONE TIME</div>
+        <div class="plan-desc">はじめての方</div>
+      </div>
+      <div class="plan">
+        <div class="plan-label">単発<br>（60分）</div>
+        <div class="plan-price">10,000<span class="yen">円</span></div>
+        <div class="plan-unit">PER SESSION</div>
+        <div class="plan-desc">時々ケアしたい方</div>
+      </div>
+      <div class="plan">
+        <div class="plan-label">月2回コース<br>（60分×2）</div>
+        <div class="plan-price">19,000<span class="yen">円</span></div>
+        <div class="plan-unit">PER MONTH / 9,500円per</div>
+        <div class="plan-desc">無理なく続けたい方</div>
+      </div>
+      <div class="plan plan-featured">
+        <div class="plan-label">月4回コース<br>（60分×4）</div>
+        <div class="plan-price">36,000<span class="yen">円</span></div>
+        <div class="plan-unit">PER MONTH / 9,000円per</div>
+        <div class="plan-desc">本格的に整えたい方</div>
+      </div>
+      <div class="plan">
+        <div class="plan-label">8回券<br>（60分×8）</div>
+        <div class="plan-price">68,000<span class="yen">円</span></div>
+        <div class="plan-unit">4 MONTHS / 8,500円per</div>
+        <div class="plan-desc">まとめ買いでお得に</div>
+      </div>
+    </div>
+    <p class="plan-note fade-in">
+      <strong>入会金</strong>　11,000円（体験当日のご入会で無料）<br>
+      <strong>お支払い</strong>　現金 / 各種クレジットカード / 交通系電子マネー / QRコード決済（Square決済）<br>
+      <strong>キャンセル</strong>　ご予約時間の24時間前以降は1回分のご請求となります
+    </p>
+  </div>
+</section>
+
+<!-- ===== FLOW ===== -->
+<section class="flow" id="flow">
+  <div class="section-inner">
+    <div class="section-header fade-in">
+      <span class="eyebrow">Flow</span>
+      <h2 class="section-title">体験レッスンの流れ</h2>
+    </div>
+    <p class="flow-intro fade-in">
+      <strong>所要時間　約90分</strong>
+      初回カウンセリング30分＋体験レッスン60分
+    </p>
+    <div class="flow-steps">
+      <div class="flow-step fade-in">
+        <div>
+          <div class="flow-num">01<span class="flow-num-sub">STEP</span></div>
+        </div>
+        <div>
+          <h3 class="flow-step-title">ご予約</h3>
+          <p class="flow-step-desc">ネット予約・公式LINE・お問い合わせフォームからご予約いただけます。</p>
+        </div>
+      </div>
+      <div class="flow-step fade-in">
+        <div>
+          <div class="flow-num">02<span class="flow-num-sub">STEP</span></div>
+        </div>
+        <div>
+          <h3 class="flow-step-title">ご来店・お着替え</h3>
+          <p class="flow-step-desc">予約時間の5分前以降にお越しください。動きやすい服装、靴下、タオル、お飲み物をご持参ください。更衣スペースをご用意しています。</p>
+        </div>
+      </div>
+      <div class="flow-step fade-in">
+        <div>
+          <div class="flow-num">03<span class="flow-num-sub">STEP</span></div>
+        </div>
+        <div>
+          <h3 class="flow-step-title">カウンセリング<span class="duration">20 min</span></h3>
+          <p class="flow-step-desc">普段のお身体の癖や生活習慣、お悩み、これからどうなっていきたいかについて、じっくり伺います。初回だけは時間を少し長めに取っています。</p>
+        </div>
+      </div>
+      <div class="flow-step fade-in">
+        <div>
+          <div class="flow-num">04<span class="flow-num-sub">STEP</span></div>
+        </div>
+        <div>
+          <h3 class="flow-step-title">姿勢と動きの見立て<span class="duration">10 min</span></h3>
+          <p class="flow-step-desc">姿勢・可動域・動作のパターンを、理学療法士の視点からチェック。あなたの身体で今起きていることを、一緒にひも解いていきます。</p>
+        </div>
+      </div>
+      <div class="flow-step fade-in">
+        <div>
+          <div class="flow-num">05<span class="flow-num-sub">STEP</span></div>
+        </div>
+        <div>
+          <h3 class="flow-step-title">体験レッスン<span class="duration">60 min</span></h3>
+          <p class="flow-step-desc">見立てをもとに、あなただけのメニューを組み立ててお届けします。レッスン後、今後の流れについて簡単にお話しさせていただきます。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq" id="faq">
+  <div class="section-inner">
+    <div class="section-header fade-in">
+      <span class="eyebrow">Q &amp; A</span>
+      <h2 class="section-title">よくあるご質問</h2>
+    </div>
+    <div class="faq-list fade-in">
+
+      <div class="faq-item">
+        <button class="faq-question">ピラティスがはじめてですが大丈夫でしょうか？<span class="plus-v"></span></button>
+        <div class="faq-answer"><p>はじめての方にも安心してお越しいただけるよう、完全マンツーマンで一人ひとりの動きを見ながら進めていきます。カウンセリングで現在の状態を丁寧に伺い、見立てに基づいてその方に合ったレッスンを組み立てますので、経験や運動歴に関わらずお越しください。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">身体が硬く、運動も苦手ですがついていけますか？<span class="plus-v"></span></button>
+        <div class="faq-answer"><p>大丈夫です。むしろ身体が硬い方、運動が久しぶりの方こそ、丁寧に見立てながら進めることで変化を感じやすいです。無理な動きを求めることはありません。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">腰痛や肩こりなど不調がありますが、受けても大丈夫ですか？<span class="plus-v"></span></button>
+        <div class="faq-answer"><p>はい、そうした方にこそおすすめです。理学療法士として医療の現場で様々な症状と向き合ってきた経験から、痛みや不調の原因を見立てた上で、安全な範囲で動いていただきます。気になる症状は遠慮なくお聞かせください。</p><em>※医師から運動を制限されている場合は、主治医にご相談の上でお越しください。</em></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">妊娠中・産後ですが受けられますか？<span class="plus-v"></span></button>
+        <div class="faq-answer"><p>産後の方は、体調が落ち着いてからお越しいただけます。妊娠中の方は、安全のため現在のところ受け入れを見合わせております。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">一般的なピラティススタジオとの違いは何ですか？<span class="plus-v"></span></button>
+        <div class="faq-answer"><p>最大の違いは、理学療法士として16年の臨床経験を持つ立場から指導していることです。"どう動かすか"の前に、"なぜ今その状態なのか"を見立てることを大切にしています。また、ピラティスだけでなく整体や東洋医学の視点も取り入れ、多角的に身体を整えていきます。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">マシンではなくマットピラティスを選んでいるのはなぜですか？<span class="plus-v"></span></button>
+        <div class="faq-answer"><p>マットピラティスは、自分の身体だけでコントロールしながら動くため、身体の使い方の癖がそのまま現れます。それこそが、見立てと指導の材料になります。マシンのサポートがない分、身体との対話が深くなるレッスンです。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">整体やアロマリンパも一緒に受けた方がいいですか？<span class="plus-v"></span></button>
+        <div class="faq-answer"><p>必須ではありませんが、ご希望に応じて別メニューとしてご案内しています。筋肉や関節の緊張が強い方は整体を、巡りやむくみが気になる方はアロマリンパを組み合わせることで、ピラティスの効果がより引き出されることもあります。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">どれくらいの頻度で通うのが効果的ですか？<span class="plus-v"></span></button>
+        <div class="faq-answer"><p>目的にもよりますが、身体の変化を実感しやすいのは週1回（月4回）ペースです。月2回でも続けていれば変化は感じられますので、ご自身のライフスタイルに合わせてお選びください。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">持ち物や服装は？<span class="plus-v"></span></button>
+        <div class="faq-answer"><p>動きやすい服装、靴下、汗拭き用のタオル、お飲み物をご持参ください。室内用シューズは不要です。更衣スペースをご用意しています。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">男性も受けられますか？<span class="plus-v"></span></button>
+        <div class="faq-answer"><p>申し訳ございません。当サロンは女性専用でご案内しております。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">キャンセル料はかかりますか？<span class="plus-v"></span></button>
+        <div class="faq-answer"><p>ご予約時間の24時間前以降のキャンセルは1回分のご請求となります（回数券は1回消化）。やむを得ない事情がある場合はご相談ください。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">支払い方法は？<span class="plus-v"></span></button>
+        <div class="faq-answer"><p>Squareでのお支払いとなり、現金、各種クレジットカード、交通系電子マネー、QRコード決済をご利用いただけます。</p></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== ACCESS ===== -->
+<section class="access" id="access">
+  <div class="section-inner">
+    <div class="section-header fade-in">
+      <span class="eyebrow">Access</span>
+      <h2 class="section-title">サロン案内</h2>
+    </div>
+    <div class="access-grid">
+      <div class="fade-in">
+        <div class="access-visual"></div>
+      </div>
+      <div class="access-info fade-in">
+        <h3>完全予約制・女性専用の<br>自宅サロン</h3>
+        <div class="access-location">福岡県福津市 宮司浜</div>
+        <p class="access-note">詳細なご住所は、ご予約いただいた方にお伝えいたします。お車でのご来場をお願いしております。</p>
+        <table class="access-table">
+          <tr><th>営業時間</th><td>完全予約制（時間帯はご相談ください）</td></tr>
+          <tr><th>定休日</th><td>不定休</td></tr>
+          <tr><th>駐車場</th><td>専用駐車場1台完備</td></tr>
+          <tr><th>アクセス</th><td>お車でのご来場をお願いしております</td></tr>
+        </table>
+        <div class="access-atmosphere">
+          海の近く、静かな住宅街にある、女性のための小さなサロンです。日常から少し離れて、自分の身体とじっくり向き合える時間を過ごしていただけます。
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="cta" id="cta">
+  <div class="section-inner">
+    <span class="eyebrow">Reservation</span>
+    <h2 class="cta-title">まずは体験レッスンから。</h2>
+    <p class="cta-sub">あなたの身体が、いまどんな状態にあるのか。<br>一緒に見立てることから、はじめていきましょう。</p>
+    <a href="#" class="btn-primary">
+      体験レッスンを予約する
+      <span class="arrow">→</span>
+    </a>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo">
+        Venus
+        <span class="footer-logo-sub">美姿勢ピラティスサロン・福津</span>
+      </div>
+    </div>
+    <ul class="footer-sns">
+      <li><a href="#">INSTAGRAM</a></li>
+      <li><a href="#">LINE</a></li>
+      <li><a href="#">CONTACT</a></li>
+    </ul>
+  </div>
+  <div class="footer-bottom">
+    <div>© 2026 Bishisei Pilates Salon Venus</div>
+    <div>
+      <a href="#">利用規約</a>
+      <a href="#">プライバシーポリシー</a>
+      <a href="#">特定商取引法に基づく表記</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Nav scroll
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 20) nav.classList.add('scrolled');
+    else nav.classList.remove('scrolled');
+  });
+
+  // Mobile menu
+  const navToggle = document.getElementById('navToggle');
+  const navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', () => {
+    navMenu.classList.toggle('open');
+  });
+  navMenu.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => navMenu.classList.remove('open'));
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const answer = btn.nextElementSibling;
+      const isOpen = btn.classList.contains('open');
+      btn.classList.toggle('open');
+      answer.classList.toggle('open');
+    });
+  });
+
+  // Fade in on scroll
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
